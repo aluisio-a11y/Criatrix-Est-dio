@@ -1,0 +1,8 @@
+{
+  "name": "Criatrix Estúdio - AI Video Suite",
+  "description": "Estúdio Profissional de IA para criação de vídeos verticais com consistência absoluta. Novas lentes para enxergar o novo mundo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
